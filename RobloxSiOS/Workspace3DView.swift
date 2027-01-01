@@ -36,7 +36,7 @@ struct Workspace3DView: UIViewRepresentable {
         let floor = SCNFloor()
         floor.reflectivity = 0
         floor.firstMaterial?.diffuse.contents = UIColor(
-            darkGray
+            Color.gray
         )
 
         scene.rootNode.addChildNode(
