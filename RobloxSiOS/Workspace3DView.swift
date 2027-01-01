@@ -98,6 +98,7 @@ struct Workspace3DView: UIViewRepresentable {
     final class Coordinator: NSObject {
         weak var editor: EditorViewModel?
 
+        @MainActor
         @objc func handleTap(_ gesture: UITapGestureRecognizer) {
             guard let view = gesture.view as? SCNView else {
                 return
