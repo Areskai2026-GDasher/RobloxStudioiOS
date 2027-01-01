@@ -6,7 +6,7 @@
 
 	objects = {
 
-/* PBXBuildFile */
+/* Build files */
 		A10000000000000000000001 = {isa = PBXBuildFile; fileRef = B20000000000000000000001; };
 		A10000000000000000000002 = {isa = PBXBuildFile; fileRef = B20000000000000000000002; };
 		A10000000000000000000003 = {isa = PBXBuildFile; fileRef = B20000000000000000000003; };
@@ -15,17 +15,17 @@
 		A10000000000000000000006 = {isa = PBXBuildFile; fileRef = B20000000000000000000006; };
 		A10000000000000000000007 = {isa = PBXBuildFile; fileRef = B20000000000000000000007; };
 
-/* PBXFileReference */
-		B20000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RobloxStudioiOSApp.swift; sourceTree = "<group>"; };
-		B20000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		B20000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorViewModel.swift; sourceTree = "<group>"; };
-		B20000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioObject.swift; sourceTree = "<group>"; };
-		B20000000000000000000005 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Workspace3DView.swift; sourceTree = "<group>"; };
-		B20000000000000000000006 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExplorerView.swift; sourceTree = "<group>"; };
-		B20000000000000000000007 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PropertiesView.swift; sourceTree = "<group>"; };
+/* Source files */
+		B20000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RobloxStudioiOSApp.swift; sourceTree = SOURCE_ROOT; };
+		B20000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = SOURCE_ROOT; };
+		B20000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorViewModel.swift; sourceTree = SOURCE_ROOT; };
+		B20000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioObject.swift; sourceTree = SOURCE_ROOT; };
+		B20000000000000000000005 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Workspace3DView.swift; sourceTree = SOURCE_ROOT; };
+		B20000000000000000000006 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExplorerView.swift; sourceTree = SOURCE_ROOT; };
+		B20000000000000000000007 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PropertiesView.swift; sourceTree = SOURCE_ROOT; };
 		C30000000000000000000001 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RobloxStudioiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
 
-/* PBXFrameworksBuildPhase */
+/* Frameworks */
 		D40000000000000000000001 = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -33,7 +33,7 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 
-/* PBXGroup */
+/* Groups */
 		E50000000000000000000001 = {
 			isa = PBXGroup;
 			children = (
@@ -46,6 +46,7 @@
 				B20000000000000000000007,
 				E50000000000000000000002,
 			);
+			path = ..;
 			sourceTree = "<group>";
 		};
 
@@ -56,7 +57,7 @@
 			sourceTree = "<group>";
 		};
 
-/* PBXNativeTarget */
+/* Target */
 		F60000000000000000000001 = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = F90000000000000000000002;
@@ -73,7 +74,7 @@
 			productType = "com.apple.product-type.application";
 		};
 
-/* PBXProject */
+/* Project */
 		F70000000000000000000001 = {
 			isa = PBXProject;
 			attributes = {
@@ -95,7 +96,7 @@
 			targets = (F60000000000000000000001);
 		};
 
-/* PBXSourcesBuildPhase */
+/* Sources */
 		D40000000000000000000002 = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -111,7 +112,7 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 
-/* PBXResourcesBuildPhase */
+/* Resources */
 		D40000000000000000000003 = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -119,7 +120,7 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 
-/* XCBuildConfiguration */
+/* Build configurations */
 		FA000000000000000000001 = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -178,7 +179,7 @@
 			name = Release;
 		};
 
-/* XCConfigurationList */
+/* Configuration lists */
 		F90000000000000000000001 = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
