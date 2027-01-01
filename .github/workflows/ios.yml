@@ -1,3 +1,4 @@
+
 name: Build Roblox Studio iOS
 
 on:
@@ -23,5 +24,20 @@ jobs:
             -scheme RobloxStudioiOS \
             -sdk iphoneos \
             -configuration Release \
+            -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO \
             build
+
+      - name: Package IPA
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/RobloxStudioiOS.app Payload/
+          /usr/bin/zip -r RobloxStudioiOS.ipa Payload
+          rm -rf Payload
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: RobloxStudioiOS-IPA
+          path: RobloxStudioiOS.ipa
+          if-no-files-found: error
